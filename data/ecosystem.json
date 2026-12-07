@@ -1,6 +1,6 @@
 {
   "meta": {
-    "snapshot": "2026-12-03",
+    "snapshot": "2026-12-07",
     "thresholds": {
       "github": 50,
       "hf": 10,
@@ -22,7 +22,7 @@
               "name": "MiniMax-AI/MiniMax-H3",
               "url": "https://github.com/MiniMax-AI/MiniMax-H3",
               "metrics": {
-                "stars": 12429
+                "stars": 12529
               },
               "updated": "2026-10-28",
               "official": true,
@@ -36,8 +36,8 @@
               "name": "MiniMaxAI/MiniMax-H3",
               "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
               "metrics": {
-                "likes": 6715,
-                "downloads": 5446995
+                "likes": 6913,
+                "downloads": 5474325
               },
               "updated": "2026-11-24",
               "official": true,
@@ -248,7 +248,7 @@
               "name": "nkxx188/ComfyUI-MiniMaxH3-Easy",
               "url": "https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy",
               "metrics": {
-                "stars": 941
+                "stars": 945
               },
               "updated": "2026-11-13",
               "note": {
@@ -261,7 +261,7 @@
               "name": "LeonQ8/ComfyUI-ALLinONE-MinimaxH3",
               "url": "https://github.com/LeonQ8/ComfyUI-ALLinONE-MinimaxH3",
               "metrics": {
-                "stars": 376
+                "stars": 377
               },
               "note": {
                 "en": "The entire H3 pipeline behind one node — pick a mode, drop in a prompt or references, generate. No graph to wire up and no hunting through a dozen node packs to find the right workflow.",
@@ -323,7 +323,7 @@
               "name": "antirez/h3.c",
               "url": "https://github.com/antirez/h3.c",
               "metrics": {
-                "stars": 3110
+                "stars": 3114
               },
               "updated": "2026-08-11",
               "official": true,
@@ -337,7 +337,7 @@
               "name": "deepbeepmeep/WanGP",
               "url": "https://github.com/deepbeepmeep/WanGP",
               "metrics": {
-                "stars": 12499
+                "stars": 12680
               },
               "updated": "2026-12-02",
               "note": {
@@ -350,9 +350,9 @@
               "name": "omnichar/OmniChar",
               "url": "https://github.com/omnichar/OmniChar",
               "metrics": {
-                "stars": 598
+                "stars": 615
               },
-              "updated": "2026-11-30",
+              "updated": "2026-12-04",
               "note": {
                 "en": "Node-based AI filmmaking on your own GPU.",
                 "zh": "节点式 AI 影视创作，跑本地 GPU。"
@@ -376,13 +376,13 @@
               "name": "mrbizarro/Phosphene",
               "url": "https://github.com/mrbizarro/Phosphene",
               "metrics": {
-                "stars": 533
+                "stars": 581
               },
               "note": {
                 "en": "Video, image and character-LoRA training on a Mac, all in MLX: no PyTorch, no CUDA, no cloud, no API key. One-click Pinokio install, and it runs LTX-2.5 alongside H3.",
                 "zh": "在 Mac 上做视频、图像与角色 LoRA 训练，全走 MLX：不要 PyTorch、不要 CUDA、不上云、不用 API key。Pinokio 一键安装，还能与 LTX-2.5 并跑。"
               },
-              "updated": "2026-12-02"
+              "updated": "2026-12-06"
             }
           ]
         },
@@ -468,7 +468,7 @@
               "name": "MiniMaxAI/MiniMax-H3-Turbo-Lora",
               "url": "https://huggingface.co/spaces/MiniMaxAI/MiniMax-H3-Turbo-Lora",
               "metrics": {
-                "likes": 501
+                "likes": 521
               },
               "updated": "2026-08-25",
               "official": true,
@@ -482,7 +482,7 @@
               "name": "multimodalart/minimax-h3",
               "url": "https://huggingface.co/spaces/multimodalart/minimax-h3",
               "metrics": {
-                "likes": 325
+                "likes": 326
               },
               "updated": "2026-09-22",
               "note": {
@@ -495,7 +495,7 @@
               "name": "mrfakename/minimax-h3-ultra-fast",
               "url": "https://huggingface.co/spaces/mrfakename/minimax-h3-ultra-fast",
               "metrics": {
-                "likes": 268
+                "likes": 270
               },
               "updated": "2026-09-04",
               "note": {
@@ -508,7 +508,7 @@
               "name": "multimodalart/minimax-h3-reference",
               "url": "https://huggingface.co/spaces/multimodalart/minimax-h3-reference",
               "metrics": {
-                "likes": 114
+                "likes": 115
               },
               "updated": "2026-08-16",
               "note": {
@@ -521,7 +521,7 @@
               "name": "akhaliq/MiniMax-H3-Turbo-Lora",
               "url": "https://huggingface.co/spaces/akhaliq/MiniMax-H3-Turbo-Lora",
               "metrics": {
-                "likes": 123
+                "likes": 124
               },
               "updated": "2026-08-24",
               "note": {
@@ -570,8 +570,8 @@
               "name": "Comfy-Org/MiniMax-H3",
               "url": "https://huggingface.co/Comfy-Org/MiniMax-H3",
               "metrics": {
-                "likes": 2702,
-                "downloads": 32232963
+                "likes": 2770,
+                "downloads": 33375728
               },
               "updated": "2026-11-15",
               "official": true,
@@ -585,10 +585,10 @@
               "name": "DeepBeepMeep/MiniMax-H3",
               "url": "https://huggingface.co/DeepBeepMeep/MiniMax-H3",
               "metrics": {
-                "likes": 94,
-                "downloads": 1777043
+                "likes": 95,
+                "downloads": 1819043
               },
-              "updated": "2026-12-02",
+              "updated": "2026-12-04",
               "note": {
                 "en": "Low-VRAM packaging from the Wan2GP author.",
                 "zh": "Wan2GP 作者的低显存打包。"
@@ -605,7 +605,7 @@
               "url": "https://huggingface.co/realrebelai/MiniMax-H3_GGUFs",
               "metrics": {
                 "likes": 236,
-                "downloads": 380942
+                "downloads": 344949
               },
               "updated": "2026-08-08",
               "tag": "GGUF",
@@ -620,7 +620,7 @@
               "url": "https://huggingface.co/Abiray/Minimax-H3-nvfp4-INT4-INT8-Convrot",
               "metrics": {
                 "likes": 263,
-                "downloads": 116605
+                "downloads": 105060
               },
               "updated": "2026-08-15",
               "tag": "NVFP4 · INT4/INT8 ConvRot",
@@ -634,8 +634,8 @@
               "name": "unsloth/MiniMax-H3-GGUF",
               "url": "https://huggingface.co/unsloth/MiniMax-H3-GGUF",
               "metrics": {
-                "likes": 437,
-                "downloads": 3761703
+                "likes": 444,
+                "downloads": 3674770
               },
               "updated": "2026-10-16",
               "tag": "GGUF",
@@ -649,8 +649,8 @@
               "name": "Abiray/MiniMax-H3-GGUF",
               "url": "https://huggingface.co/Abiray/MiniMax-H3-GGUF",
               "metrics": {
-                "likes": 164,
-                "downloads": 244167
+                "likes": 165,
+                "downloads": 231006
               },
               "updated": "2026-08-08",
               "tag": "GGUF",
@@ -664,7 +664,7 @@
               "name": "lilcheaty/MiniMax-H3-NVFP4",
               "url": "https://huggingface.co/lilcheaty/MiniMax-H3-NVFP4",
               "metrics": {
-                "likes": 166
+                "likes": 167
               },
               "updated": "2026-08-05",
               "tag": "NVFP4",
@@ -678,8 +678,8 @@
               "name": "molbal/MiniMax-H3-GGUF",
               "url": "https://huggingface.co/molbal/MiniMax-H3-GGUF",
               "metrics": {
-                "likes": 73,
-                "downloads": 71260
+                "likes": 74,
+                "downloads": 64388
               },
               "updated": "2026-08-12",
               "tag": "GGUF",
@@ -694,7 +694,7 @@
               "url": "https://huggingface.co/leejet/MiniMax-H3-GGUF",
               "metrics": {
                 "likes": 35,
-                "downloads": 363581
+                "downloads": 404079
               },
               "updated": "2026-11-14",
               "tag": "GGUF",
@@ -709,7 +709,7 @@
               "url": "https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF",
               "metrics": {
                 "likes": 92,
-                "downloads": 923548
+                "downloads": 897909
               },
               "note": {
                 "en": "GGUF built on the pruned weights — the smallest route that still tracks the ComfyUI build.",
@@ -728,7 +728,7 @@
               "name": "Kijai/MiniMax-H3_comfy",
               "url": "https://huggingface.co/Kijai/MiniMax-H3_comfy",
               "metrics": {
-                "likes": 549
+                "likes": 564
               },
               "updated": "2026-12-02",
               "note": {
@@ -741,7 +741,7 @@
               "name": "Kijai/MiniMax-H3-experimental",
               "url": "https://huggingface.co/Kijai/MiniMax-H3-experimental",
               "metrics": {
-                "likes": 711
+                "likes": 716
               },
               "updated": "2026-11-24",
               "note": {
@@ -767,7 +767,7 @@
               "name": "NicoLab28/ClipProj-MiniMax-H3",
               "url": "https://huggingface.co/NicoLab28/ClipProj-MiniMax-H3",
               "metrics": {
-                "likes": 197
+                "likes": 199
               },
               "updated": "2026-08-16",
               "note": {
@@ -781,7 +781,7 @@
               "url": "https://huggingface.co/Mamad8/MiniMax-H3-Image-VAE",
               "metrics": {
                 "likes": 99,
-                "downloads": 10020
+                "downloads": 9499
               },
               "updated": "2026-08-08",
               "note": {
@@ -794,7 +794,7 @@
               "name": "nicolab28/ComfyUI-ClipProj",
               "url": "https://github.com/nicolab28/ComfyUI-ClipProj",
               "metrics": {
-                "stars": 206
+                "stars": 209
               },
               "updated": "2026-08-17",
               "note": {
@@ -807,7 +807,7 @@
               "name": "smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models",
               "url": "https://huggingface.co/smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models",
               "metrics": {
-                "likes": 432
+                "likes": 439
               },
               "note": {
                 "en": "Pre-merged fl2va/ref2va hybrids, for when you would rather download the combination than assemble it with a hybrid loader.",
@@ -830,8 +830,8 @@
               "name": "larryvrh/MiniMax-H3-Turbo-Lora",
               "url": "https://huggingface.co/larryvrh/MiniMax-H3-Turbo-Lora",
               "metrics": {
-                "likes": 1264,
-                "downloads": 177235
+                "likes": 1268,
+                "downloads": 171689
               },
               "updated": "2026-08-08",
               "official": true,
@@ -845,7 +845,7 @@
               "name": "Larryvrh/ComfyUI-MiniMax-H3-Turbo",
               "url": "https://github.com/Larryvrh/ComfyUI-MiniMax-H3-Turbo",
               "metrics": {
-                "stars": 637
+                "stars": 639
               },
               "updated": "2026-08-14",
               "note": {
@@ -858,8 +858,8 @@
               "name": "lightx2v/Minimax-h3-Turbo",
               "url": "https://huggingface.co/lightx2v/Minimax-h3-Turbo",
               "metrics": {
-                "likes": 1215,
-                "downloads": 1847716
+                "likes": 1225,
+                "downloads": 1876537
               },
               "updated": "2026-11-24",
               "note": {
@@ -885,8 +885,8 @@
               "name": "drbaph/MiniMax-H3-Turbo-Lora-ComfyUI",
               "url": "https://huggingface.co/drbaph/MiniMax-H3-Turbo-Lora-ComfyUI",
               "metrics": {
-                "likes": 538,
-                "downloads": 230536
+                "likes": 539,
+                "downloads": 231143
               },
               "updated": "2026-09-19",
               "note": {
@@ -925,8 +925,8 @@
               "name": "Abiray/MiniMax-H3-Turbo-Lora-Pruned-ComfyUI",
               "url": "https://huggingface.co/Abiray/MiniMax-H3-Turbo-Lora-Pruned-ComfyUI",
               "metrics": {
-                "likes": 50,
-                "downloads": 5184
+                "likes": 51,
+                "downloads": 5529
               },
               "updated": "2026-08-09",
               "note": {
@@ -957,7 +957,7 @@
               "name": "kijai/ComfyUI-SolAttn_triton",
               "url": "https://github.com/kijai/ComfyUI-SolAttn_triton",
               "metrics": {
-                "stars": 508
+                "stars": 510
               },
               "updated": "2026-09-07",
               "note": {
@@ -983,7 +983,7 @@
               "name": "xmarre/ComfyUI-Spectrum-MiniMax-H3",
               "url": "https://github.com/xmarre/ComfyUI-Spectrum-MiniMax-H3",
               "metrics": {
-                "stars": 730
+                "stars": 734
               },
               "updated": "2026-11-17",
               "note": {
@@ -1022,7 +1022,7 @@
               "name": "duckyshell/ComfyUI-MiniMaxH3-FirstBlockCache",
               "url": "https://github.com/duckyshell/ComfyUI-MiniMaxH3-FirstBlockCache",
               "metrics": {
-                "stars": 115
+                "stars": 116
               },
               "updated": "2026-10-12",
               "note": {
@@ -1048,7 +1048,7 @@
               "name": "Tr1dae/ComfyUI-MiniMaxH3_LatentUpscaler",
               "url": "https://github.com/Tr1dae/ComfyUI-MiniMaxH3_LatentUpscaler",
               "metrics": {
-                "stars": 285
+                "stars": 286
               },
               "updated": "2026-08-17",
               "note": {
@@ -1061,7 +1061,7 @@
               "name": "LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler",
               "url": "https://github.com/LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler",
               "metrics": {
-                "stars": 876
+                "stars": 884
               },
               "note": {
                 "en": "Upscales H3's 24-channel latents with a trained network rather than naive interpolation, skipping the expensive VAE decode/encode round trip on the way to high resolution.",
@@ -1084,8 +1084,8 @@
               "name": "fal/MiniMax-H3-Realism-People-LoRA",
               "url": "https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA",
               "metrics": {
-                "likes": 573,
-                "downloads": 140316
+                "likes": 579,
+                "downloads": 137253
               },
               "updated": "2026-08-12",
               "official": true,
@@ -1113,7 +1113,7 @@
               "url": "https://huggingface.co/Jojocodex/minimax-h3-spatial-physics-lora",
               "metrics": {
                 "likes": 145,
-                "downloads": 16840
+                "downloads": 16795
               },
               "note": {
                 "en": "Trained for spatial reasoning and object motion rather than a look — aimed at the physics H3 gets wrong.",
@@ -1172,7 +1172,7 @@
               "name": "modelscope/DiffSynth-Studio",
               "url": "https://github.com/modelscope/DiffSynth-Studio",
               "metrics": {
-                "stars": 13461
+                "stars": 13470
               },
               "updated": "2026-12-01",
               "note": {
@@ -1198,9 +1198,9 @@
               "name": "ostris/ai-toolkit",
               "url": "https://github.com/ostris/ai-toolkit",
               "metrics": {
-                "stars": 12761
+                "stars": 12790
               },
-              "updated": "2026-12-01",
+              "updated": "2026-12-07",
               "note": {
                 "en": "Added H3 t2v and i2v training.",
                 "zh": "已加入 H3 t2v / i2v 训练。"
@@ -1211,9 +1211,9 @@
               "name": "unslothai/unsloth",
               "url": "https://github.com/unslothai/unsloth",
               "metrics": {
-                "stars": 80654
+                "stars": 81691
               },
-              "updated": "2026-12-03",
+              "updated": "2026-12-07",
               "note": {
                 "en": "Lists MiniMax-H3 among its supported training targets.",
                 "zh": "支持的训练目标中明确列出 MiniMax-H3。"
@@ -1234,9 +1234,9 @@
               "name": "NikoDemon80/ComfyUI-H3-Motion-Context",
               "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
               "metrics": {
-                "stars": 1459
+                "stars": 1488
               },
-              "updated": "2026-11-29",
+              "updated": "2026-12-06",
               "official": true,
               "trick": "long-video",
               "note": {
@@ -1249,7 +1249,7 @@
               "name": "ethanfel/ComfyUI-MiniMaxH3-Context-Loop",
               "url": "https://github.com/ethanfel/ComfyUI-MiniMaxH3-Context-Loop",
               "metrics": {
-                "stars": 585
+                "stars": 590
               },
               "updated": "2026-10-14",
               "trick": "long-video",
@@ -1292,9 +1292,9 @@
               "name": "matlowai/ComfyUI-MAINodes",
               "url": "https://github.com/matlowai/ComfyUI-MAINodes",
               "metrics": {
-                "stars": 267
+                "stars": 269
               },
-              "updated": "2026-11-30",
+              "updated": "2026-12-04",
               "trick": "misc",
               "note": {
                 "en": "Contact-sheet diffusion (several views of one subject in a single generation) plus a motion lab for test-time de-roping.",
@@ -1306,14 +1306,14 @@
               "name": "tritant/ComfyUI_MiniMax_H3_Extender",
               "url": "https://github.com/tritant/ComfyUI_MiniMax_H3_Extender",
               "metrics": {
-                "stars": 389
+                "stars": 402
               },
               "note": {
                 "en": "Folds Ref2VA conditioning, Motion Context, disk caching, multi-clip generation and image/audio references into one node, so long continuous sequences stop requiring a hand-built graph.",
                 "zh": "把 Ref2VA 条件、Motion Context、磁盘缓存、多片段生成与图像/音频参考收进一个节点，长连续片段不用再手搭一整张图。"
               },
               "trick": "long-video",
-              "updated": "2026-11-22"
+              "updated": "2026-12-04"
             },
             {
               "kind": "gh",
@@ -1358,7 +1358,7 @@
               "name": "huangserva/ComfyUI_MiniMaxH3_Director",
               "url": "https://github.com/huangserva/ComfyUI_MiniMaxH3_Director",
               "metrics": {
-                "stars": 1631
+                "stars": 1645
               },
               "updated": "2026-08-04",
               "official": true,
@@ -1372,9 +1372,9 @@
               "name": "AIMixer/ComfyUI_MiniMaxH3_Director",
               "url": "https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director",
               "metrics": {
-                "stars": 2988
+                "stars": 3008
               },
-              "updated": "2026-12-02",
+              "updated": "2026-12-05",
               "note": {
                 "en": "Multi-segment directing, adapted to the official nodes.",
                 "zh": "多段导演，适配官方节点。"
@@ -1385,7 +1385,7 @@
               "name": "seesee75-commits/ComfyUI-MiniMaxH3-Director",
               "url": "https://github.com/seesee75-commits/ComfyUI-MiniMaxH3-Director",
               "metrics": {
-                "stars": 370
+                "stars": 372
               },
               "updated": "2026-11-03",
               "note": {
@@ -1398,7 +1398,7 @@
               "name": "agent-next/video-agent",
               "url": "https://github.com/agent-next/video-agent",
               "metrics": {
-                "stars": 127
+                "stars": 128
               },
               "updated": "2026-10-10",
               "note": {
@@ -1434,7 +1434,7 @@
               "name": "Rimagination/h3lite",
               "url": "https://github.com/Rimagination/h3lite",
               "metrics": {
-                "stars": 534
+                "stars": 533
               },
               "note": {
                 "en": "Hardware-aware Codex skill for local generation through ComfyUI: it profiles what you have and picks the route — low-VRAM fast, or quality — instead of making you choose. Bilingual docs.",
@@ -1447,7 +1447,7 @@
               "name": "benjiyaya/Minimax-H3-Prompt-AgentSkill",
               "url": "https://github.com/benjiyaya/Minimax-H3-Prompt-AgentSkill",
               "metrics": {
-                "stars": 168
+                "stars": 171
               },
               "updated": "2026-08-06",
               "note": {
@@ -1460,7 +1460,7 @@
               "name": "SlavaSexton/ComfyUI-Agent-Kit",
               "url": "https://github.com/SlavaSexton/ComfyUI-Agent-Kit",
               "metrics": {
-                "stars": 126
+                "stars": 127
               },
               "updated": "2026-11-02",
               "note": {
@@ -1473,9 +1473,9 @@
               "name": "T8mars/minimax-h3-prompt-skill-T8",
               "url": "https://github.com/T8mars/minimax-h3-prompt-skill-T8",
               "metrics": {
-                "stars": 368
+                "stars": 370
               },
-              "updated": "2026-11-29",
+              "updated": "2026-12-06",
               "note": {
                 "en": "Creative-DNA prompt cases packaged as installable skills.",
                 "zh": "以可安装 skill 形式打包的创意 DNA 提示词案例。"
@@ -1509,7 +1509,7 @@
               "name": "T8mars/comfyui-minimax-h3-audio-T8",
               "url": "https://github.com/T8mars/comfyui-minimax-h3-audio-T8",
               "metrics": {
-                "stars": 1308
+                "stars": 1314
               },
               "updated": "2026-12-02",
               "note": {
@@ -1522,7 +1522,7 @@
               "name": "ethanfel/ComfyUI-MiniMax-H3-Guide",
               "url": "https://github.com/ethanfel/ComfyUI-MiniMax-H3-Guide",
               "metrics": {
-                "stars": 365
+                "stars": 367
               },
               "updated": "2026-08-11",
               "note": {
@@ -1535,7 +1535,7 @@
               "name": "Carasibana/ComfyUI-H3-FaceRefine",
               "url": "https://github.com/Carasibana/ComfyUI-H3-FaceRefine",
               "metrics": {
-                "stars": 658
+                "stars": 675
               },
               "updated": "2026-09-13",
               "note": {
@@ -1561,7 +1561,7 @@
               "name": "scottmudge/ComfyUI_MinimaxH3HybridLoader",
               "url": "https://github.com/scottmudge/ComfyUI_MinimaxH3HybridLoader",
               "metrics": {
-                "stars": 188
+                "stars": 189
               },
               "updated": "2026-08-11",
               "note": {
@@ -1585,7 +1585,7 @@
               "url": "https://huggingface.co/lightx2v/MiniMax-H3-Prompt-Rewriter-LoRA",
               "metrics": {
                 "likes": 192,
-                "downloads": 188
+                "downloads": 162
               },
               "updated": "2026-10-16",
               "note": {
@@ -1611,7 +1611,7 @@
               "name": "1038lab/ComfyUI-MiniMax-H3-Promptor",
               "url": "https://github.com/1038lab/ComfyUI-MiniMax-H3-Promptor",
               "metrics": {
-                "stars": 275
+                "stars": 279
               },
               "updated": "2026-09-12",
               "note": {
@@ -1624,9 +1624,9 @@
               "name": "T8mars/comfyui-minimax-h3-prompt-enhancer-T8",
               "url": "https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8",
               "metrics": {
-                "stars": 433
+                "stars": 437
               },
-              "updated": "2026-11-21",
+              "updated": "2026-12-05",
               "note": {
                 "en": "Multimodal prompt enhancement.",
                 "zh": "多模态提示词增强。"
@@ -1637,7 +1637,7 @@
               "name": "Adudeguyman/…-PromptBuilder",
               "url": "https://github.com/Adudeguyman/ComfyUI-Fantastic-MiniMaxH3-PromptBuilder",
               "metrics": {
-                "stars": 349
+                "stars": 354
               },
               "updated": "2026-10-17",
               "note": {
@@ -1650,7 +1650,7 @@
               "name": "duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer",
               "url": "https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer",
               "metrics": {
-                "stars": 335
+                "stars": 338
               },
               "updated": "2026-11-28",
               "note": {
@@ -1676,7 +1676,7 @@
               "name": "benjiyaya/ComfyUI-H3-VisionPromptor",
               "url": "https://github.com/benjiyaya/ComfyUI-H3-VisionPromptor",
               "metrics": {
-                "stars": 128
+                "stars": 129
               },
               "note": {
                 "en": "Give it an idea plus optional reference images and it returns a prompt with shots, camera vocabulary, dialogue tags, soundscape and music fields filled in.",
@@ -1717,7 +1717,7 @@
               "name": "H3 [LightX2V 6-8steps] collection",
               "url": "https://civitai.com/models/579280",
               "metrics": {
-                "downloads": 40072
+                "downloads": 40188
               },
               "civitaiType": "Workflows",
               "realname": "MOSS | H3 | KREA2 | QW21 | LTX25 | ideo4 Workflows",
@@ -1731,7 +1731,7 @@
               "name": "MiniMax H3 INT8/INT4 ConvRot",
               "url": "https://civitai.com/models/2830065",
               "metrics": {
-                "downloads": 57986
+                "downloads": 58689
               },
               "civitaiType": "Checkpoint",
               "realname": "Minimax H3 INT8/INT6/INT4 ConvRot",
@@ -1745,7 +1745,7 @@
               "name": "Lonecat's Simple Workflows",
               "url": "https://civitai.com/models/2600919",
               "metrics": {
-                "downloads": 35142
+                "downloads": 35715
               },
               "civitaiType": "Workflows",
               "realname": "Lonecat’s Simple Speed Boost 🚀 Workflows | 简易加速工作流 (MiniMax H3, Krea 2, Qwen 2.1, ZIT, Klein_9b, Illustrious, Flux, Wan2.2, Qwen Image Edit)",
@@ -1759,7 +1759,7 @@
               "name": "MiniMax H3 lightx2v turbo accelerator",
               "url": "https://civitai.com/models/1063735",
               "metrics": {
-                "downloads": 26201
+                "downloads": 26371
               },
               "civitaiType": "LORA",
               "realname": "Accelerator LoRAs",
@@ -1773,7 +1773,7 @@
               "name": "MiniMax H3: EZ Turbo / RTX Upscale / LTX Refine",
               "url": "https://civitai.com/models/2831976",
               "metrics": {
-                "downloads": 18476
+                "downloads": 18574
               },
               "civitaiType": "Workflows",
               "realname": "Minimax H3: EZ  | Turbo . Optimal . RTX Upscale . LTX Refine | R2VA . ITVA . T2VA . FL2VA",
@@ -1787,7 +1787,7 @@
               "name": "T2V / I2V / REF2V Advanced Filmmaking",
               "url": "https://civitai.com/models/2834514",
               "metrics": {
-                "downloads": 26370
+                "downloads": 26552
               },
               "civitaiType": "Workflows",
               "realname": "Minimax H3 T2V / I2V / REF2V Advanced Filmmaking Workflow | All Speedups + QoL Features",
@@ -1801,7 +1801,7 @@
               "name": "MiniMax-H3 Multishot Seamless Chain",
               "url": "https://civitai.com/models/2833322",
               "metrics": {
-                "downloads": 12036
+                "downloads": 12113
               },
               "civitaiType": "Workflows",
               "realname": "MiniMax-H3 Multishot — Seamless Chain: multi-shot scenes that render as one continuous take (picture + audio)",
@@ -1815,7 +1815,7 @@
               "name": "Ultra Fastest Workflow (6GB VRAM / 16GB RAM)",
               "url": "https://civitai.com/models/2835250",
               "metrics": {
-                "downloads": 15309
+                "downloads": 15380
               },
               "civitaiType": "Workflows",
               "realname": "MiniMax H3 Ultra Fastest True 4 Steps + HD Sound | 6GB VRAM 16GB RAM",
@@ -1829,7 +1829,7 @@
               "name": "SageAttention four-mode workflow",
               "url": "https://civitai.com/models/2831550",
               "metrics": {
-                "downloads": 12189
+                "downloads": 12274
               },
               "civitaiType": "ComfyWorkflows",
               "realname": "MiniMax H3 Workflows (T2V, I2V, First-Last-Frame, Ref2V) with SageAttention + Turbo Lora + VEDA Attention (x1.7-x2 boost)) + RIFE VFI Interpolation",
@@ -1843,7 +1843,7 @@
               "name": "4 STEPS TURBO AIO",
               "url": "https://civitai.com/models/2838258",
               "metrics": {
-                "downloads": 6108
+                "downloads": 6141
               },
               "civitaiType": "Workflows",
               "realname": "MINIMAX H3 // 4 STEPS TURBO VIDEO AIO WORKFLOW ⚡",
@@ -1857,7 +1857,7 @@
               "name": "INT4 ConvRot (12GB VRAM)",
               "url": "https://civitai.com/models/2830162",
               "metrics": {
-                "downloads": 5448
+                "downloads": 5512
               },
               "civitaiType": "Checkpoint",
               "realname": "MiniMax H3 INT4 ConvRot | 12GB VRAM",
@@ -1871,7 +1871,7 @@
               "name": "SEEDVR2 upscaler + Ollama prompt helper",
               "url": "https://civitai.com/models/2836319",
               "metrics": {
-                "downloads": 5335
+                "downloads": 5390
               },
               "civitaiType": "Workflows",
               "realname": "MiniMax H3 with SEEDVR2 upscaler + Ollama prompt helper | 16GB VRAM 32GB RAM",
@@ -1885,7 +1885,7 @@
               "name": "Claymation Transformation",
               "url": "https://civitai.com/models/1659949",
               "metrics": {
-                "downloads": 2628
+                "downloads": 2678
               },
               "civitaiType": "LORA",
               "realname": "Claymation Transformation - MiniMax H3 R2VA / Wan2.2-2.1 14b T2V",
@@ -2028,7 +2028,7 @@
               "name": "wildminder/awesome-minimax-H3",
               "url": "https://github.com/wildminder/awesome-minimax-H3",
               "metrics": {
-                "stars": 633
+                "stars": 635
               },
               "updated": "2026-11-25",
               "note": {
@@ -2041,9 +2041,9 @@
               "name": "AtlasCloudAI/awesome-minimax-h3-prompts",
               "url": "https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts",
               "metrics": {
-                "stars": 78
+                "stars": 79
               },
-              "updated": "2026-12-02",
+              "updated": "2026-12-06",
               "note": {
                 "en": "Our companion list: H3 prompts from the official showcase, each with its generated preview, in 20 languages.",
                 "zh": "本清单的姊妹仓：官方案例 H3 提示词，每条附成片预览，20 语言。"
