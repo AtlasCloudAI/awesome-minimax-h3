@@ -1683,6 +1683,19 @@
                 "zh": "给它一个想法（可选附参考图），它返回一条把镜头、运镜词汇、对白标记、声景与音乐字段都填好的提示词。"
               },
               "updated": "2026-08-09"
+            },
+            {
+              "kind": "link",
+              "name": {
+                "en": "vflow — MiniMax H3 Prompt Library",
+                "zh": "vflow — MiniMax H3 提示词库"
+              },
+              "url": "https://vflow.live/prompts/minimax-h3/",
+              "metrics": {},
+              "note": {
+                "en": "Searchable library of 875+ verified creator MiniMax H3 video prompts with camera/lighting/audio filters and playable previews.",
+                "zh": "可检索的 875+ 条真实创作者 MiniMax H3 视频提示词库，含运镜/光影/音频筛选与视频预览。"
+              }
             }
           ]
         }
