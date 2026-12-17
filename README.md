@@ -1,6 +1,6 @@
 # Awesome MiniMax H3
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Entries](https://img.shields.io/badge/entries-137-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3) [![Verified](https://img.shields.io/badge/links%20verified-2026--12--14-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Entries](https://img.shields.io/badge/entries-137-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3) [![Verified](https://img.shields.io/badge/links%20verified-2026--12--17-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3)
 
 > Everything built on top of MiniMax H3 — the open-weight omni-modal video model that generates picture and native audio together. Weights, quantizations, LoRAs, ComfyUI nodes, workflows and the tricks people found. Every entry checked against a live API and dated.
 
@@ -26,7 +26,7 @@
 - [What is MiniMax H3?](#what-is-minimax-h3)
 - [What gets in](#what-gets-in)
 
-**How to read an entry.** Every entry carries its popularity and the date it was last touched, both read from the live API on 2026-12-14. `⭐` marks a community project that MiniMax named itself, in its release roundup or on its community picks page — so it is not applied inside the Official section, where everything is official by definition.
+**How to read an entry.** Every entry carries its popularity and the date it was last touched, both read from the live API on 2026-12-17. `⭐` marks a community project that MiniMax named itself, in its release roundup or on its community picks page — so it is not applied inside the Official section, where everything is official by definition.
 
 ---
 
@@ -36,8 +36,8 @@ Start here. Weights, docs and the endpoints, straight from MiniMax.
 
 ### Model and weights
 
-- [MiniMax-AI/MiniMax-H3](https://github.com/MiniMax-AI/MiniMax-H3) `12.7k★ · 2026-10-28` — Official repository — inference code, model card and the reference pipelines for every H3 task.
-- [MiniMaxAI/MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) `7.3k♥ · 6M↓ · 2026-11-24` — Official weights on Hugging Face.
+- [MiniMax-AI/MiniMax-H3](https://github.com/MiniMax-AI/MiniMax-H3) `12.8k★ · 2026-10-28` — Official repository — inference code, model card and the reference pipelines for every H3 task.
+- [MiniMaxAI/MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) `7.4k♥ · 6.3M↓ · 2026-11-24` — Official weights on Hugging Face.
 - [MiniMax/MiniMax-H3 (ModelScope)](https://modelscope.cn/models/MiniMax/MiniMax-H3) — Official weights on ModelScope — the faster mirror inside mainland China.
 
 ### Documentation, API and community
@@ -61,7 +61,7 @@ Getting H3 to produce a first clip, on whatever hardware you actually have.
 - ⭐ [ComfyUI official H3 tutorial](https://docs.comfy.org/tutorials/video/minimax/minimax-h3) — The path of least resistance for a first local run.
 - ⭐ [Comfy template: text-to-video](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_minimax_h3_t2v.json) — Official t2v workflow template.
 - ⭐ [Comfy template: reference-to-video](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_minimax_h3_r2v.json) — Official r2v workflow template.
-- [nkxx188/ComfyUI-MiniMaxH3-Easy](https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy) `950★ · 2026-11-13` — One node set covering t2v, i2v, first/last-frame and reference modes.
+- [nkxx188/ComfyUI-MiniMaxH3-Easy](https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy) `952★ · 2026-11-13` — One node set covering t2v, i2v, first/last-frame and reference modes.
 - [LeonQ8/ComfyUI-ALLinONE-MinimaxH3](https://github.com/LeonQ8/ComfyUI-ALLinONE-MinimaxH3) `380★ · 2026-12-10` — The entire H3 pipeline behind one node — pick a mode, drop in a prompt or references, generate. No graph to wire up and no hunting through a dozen node packs to find the right workflow.
 
 ### Serving frameworks
@@ -73,10 +73,10 @@ Getting H3 to produce a first clip, on whatever hardware you actually have.
 ### Local and cross-platform
 
 - ⭐ [antirez/h3.c](https://github.com/antirez/h3.c) `3.1k★ · 2026-08-11` — Redis author antirez rewrote H3 inference from scratch in C + Metal: safetensors read directly, Qwen text/vision encoders, DiT and both VAEs in one native Mac binary — no Python, no PyTorch. Covers t2av, first/last-frame and Ref2VA.
-- [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) `13.1k★ · 2026-12-13` — Runs H3 on low-VRAM consumer cards; pairs with the DeepBeepMeep packaged weights.
-- [omnichar/OmniChar](https://github.com/omnichar/OmniChar) `626★ · 2026-12-11` — Node-based AI filmmaking on your own GPU.
-- [PipeNetwork/minimax-h3-mlx](https://github.com/PipeNetwork/minimax-h3-mlx) `97★ · 2026-08-10` — MLX port of the full 33B joint video+audio pipeline, validated against the reference implementation.
-- [mrbizarro/Phosphene](https://github.com/mrbizarro/Phosphene) `638★ · 2026-12-13` — Video, image and character-LoRA training on a Mac, all in MLX: no PyTorch, no CUDA, no cloud, no API key. One-click Pinokio install, and it runs LTX-2.5 alongside H3.
+- [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) `13.2k★ · 2026-12-16` — Runs H3 on low-VRAM consumer cards; pairs with the DeepBeepMeep packaged weights.
+- [omnichar/OmniChar](https://github.com/omnichar/OmniChar) `627★ · 2026-12-16` — Node-based AI filmmaking on your own GPU.
+- [PipeNetwork/minimax-h3-mlx](https://github.com/PipeNetwork/minimax-h3-mlx) `98★ · 2026-08-10` — MLX port of the full 33B joint video+audio pipeline, validated against the reference implementation.
+- [mrbizarro/Phosphene](https://github.com/mrbizarro/Phosphene) `681★ · 2026-12-16` — Video, image and character-LoRA training on a Mac, all in MLX: no PyTorch, no CUDA, no cloud, no API key. One-click Pinokio install, and it runs LTX-2.5 alongside H3.
 
 ### Hardware-specific
 
@@ -88,11 +88,11 @@ Getting H3 to produce a first clip, on whatever hardware you actually have.
 
 ### Try it online
 
-- ⭐ [MiniMaxAI/MiniMax-H3-Turbo-Lora](https://huggingface.co/spaces/MiniMaxAI/MiniMax-H3-Turbo-Lora) `535♥ · 2026-08-25` — Official Space running the Turbo LoRA.
-- [multimodalart/minimax-h3](https://huggingface.co/spaces/multimodalart/minimax-h3) `331♥ · 2026-09-22` — The most-liked community Space.
+- ⭐ [MiniMaxAI/MiniMax-H3-Turbo-Lora](https://huggingface.co/spaces/MiniMaxAI/MiniMax-H3-Turbo-Lora) `536♥ · 2026-08-25` — Official Space running the Turbo LoRA.
+- [multimodalart/minimax-h3](https://huggingface.co/spaces/multimodalart/minimax-h3) `335♥ · 2026-12-16` — The most-liked community Space.
 - [mrfakename/minimax-h3-ultra-fast](https://huggingface.co/spaces/mrfakename/minimax-h3-ultra-fast) `271♥ · 2026-09-04` — Few-step variant, for a quick look.
-- [multimodalart/minimax-h3-reference](https://huggingface.co/spaces/multimodalart/minimax-h3-reference) `119♥ · 2026-08-16` — Try the reference-conditioned (Ref2VA) mode in the browser.
-- [akhaliq/MiniMax-H3-Turbo-Lora](https://huggingface.co/spaces/akhaliq/MiniMax-H3-Turbo-Lora) `124♥ · 2026-08-24` — Another hosted Turbo LoRA demo.
+- [multimodalart/minimax-h3-reference](https://huggingface.co/spaces/multimodalart/minimax-h3-reference) `121♥ · 2026-12-16` — Try the reference-conditioned (Ref2VA) mode in the browser.
+- [akhaliq/MiniMax-H3-Turbo-Lora](https://huggingface.co/spaces/akhaliq/MiniMax-H3-Turbo-Lora) `126♥ · 2026-08-24` — Another hosted Turbo LoRA demo.
 - [geocine/MiniMax-H3-Prompt-Enhancer](https://huggingface.co/spaces/geocine/MiniMax-H3-Prompt-Enhancer) `23♥ · 2026-08-09` — Expands a bare idea into an H3-shaped prompt.
 - [Atlas Cloud — hosted H3 API](https://www.atlascloud.ai/models/minimax/h3/text-to-video?utm_source=github&utm_campaign=awesome-minimax-h3) — Hosted t2v, i2v and ref2v endpoints, for when you would rather not keep 42GB resident. Disclosure: run by the people who maintain this list.
 
@@ -102,29 +102,29 @@ The full model is 123.6GB. These are the projects that got it down to something 
 
 ### Packaged builds
 
-- ⭐ [Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3) `2.8k♥ · 33.7M↓ · 2026-11-15` — The ComfyUI packaged build, and by download count the way most people actually run H3: 40% of the modulation weights pruned, INT8 ConvRot and custom kernels take 123.6GB down to 42.5GB.
-- [DeepBeepMeep/MiniMax-H3](https://huggingface.co/DeepBeepMeep/MiniMax-H3) `98♥ · 1.8M↓ · 2026-12-12` — Low-VRAM packaging from the Wan2GP author.
+- ⭐ [Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3) `2.8k♥ · 34.5M↓ · 2026-11-15` — The ComfyUI packaged build, and by download count the way most people actually run H3: 40% of the modulation weights pruned, INT8 ConvRot and custom kernels take 123.6GB down to 42.5GB.
+- [DeepBeepMeep/MiniMax-H3](https://huggingface.co/DeepBeepMeep/MiniMax-H3) `98♥ · 1.9M↓ · 2026-12-12` — Low-VRAM packaging from the Wan2GP author.
 
 ### Quantizations
 
-- [realrebelai/MiniMax-H3_GGUFs](https://huggingface.co/realrebelai/MiniMax-H3_GGUFs) *(GGUF)* `239♥ · 317.9k↓ · 2026-08-08` — The most-liked GGUF set.
-- [Abiray/Minimax-H3-nvfp4-INT4-INT8-Convrot](https://huggingface.co/Abiray/Minimax-H3-nvfp4-INT4-INT8-Convrot) *(NVFP4 · INT4/INT8 ConvRot)* `265♥ · 92.6k↓ · 2026-08-15` — Mixed-precision builds; the download leader among community quants.
-- [unsloth/MiniMax-H3-GGUF](https://huggingface.co/unsloth/MiniMax-H3-GGUF) *(GGUF)* `462♥ · 3.8M↓ · 2026-10-16` — Unsloth's GGUF conversions.
-- [Abiray/MiniMax-H3-GGUF](https://huggingface.co/Abiray/MiniMax-H3-GGUF) *(GGUF)* `168♥ · 232.2k↓ · 2026-08-08` — Widely used GGUF set.
+- [realrebelai/MiniMax-H3_GGUFs](https://huggingface.co/realrebelai/MiniMax-H3_GGUFs) *(GGUF)* `239♥ · 303.6k↓ · 2026-08-08` — The most-liked GGUF set.
+- [Abiray/Minimax-H3-nvfp4-INT4-INT8-Convrot](https://huggingface.co/Abiray/Minimax-H3-nvfp4-INT4-INT8-Convrot) *(NVFP4 · INT4/INT8 ConvRot)* `267♥ · 84.6k↓ · 2026-08-15` — Mixed-precision builds; the download leader among community quants.
+- [unsloth/MiniMax-H3-GGUF](https://huggingface.co/unsloth/MiniMax-H3-GGUF) *(GGUF)* `467♥ · 3.8M↓ · 2026-10-16` — Unsloth's GGUF conversions.
+- [Abiray/MiniMax-H3-GGUF](https://huggingface.co/Abiray/MiniMax-H3-GGUF) *(GGUF)* `167♥ · 217.5k↓ · 2026-08-08` — Widely used GGUF set.
 - [lilcheaty/MiniMax-H3-NVFP4](https://huggingface.co/lilcheaty/MiniMax-H3-NVFP4) *(NVFP4)* `167♥ · 2026-08-05` — NVFP4 for Blackwell-class cards.
-- [molbal/MiniMax-H3-GGUF](https://huggingface.co/molbal/MiniMax-H3-GGUF) *(GGUF)* `75♥ · 76.3k↓ · 2026-08-12` — Another GGUF line.
-- [leejet/MiniMax-H3-GGUF](https://huggingface.co/leejet/MiniMax-H3-GGUF) *(GGUF)* `36♥ · 388k↓ · 2026-11-14` — From the author of stable-diffusion.cpp.
-- [Abiray/MiniMax-H3-Pruned-GGUF](https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF) *(GGUF)* `92♥ · 831k↓ · 2026-08-07` — GGUF built on the pruned weights — the smallest route that still tracks the ComfyUI build.
+- [molbal/MiniMax-H3-GGUF](https://huggingface.co/molbal/MiniMax-H3-GGUF) *(GGUF)* `75♥ · 70.2k↓ · 2026-08-12` — Another GGUF line.
+- [leejet/MiniMax-H3-GGUF](https://huggingface.co/leejet/MiniMax-H3-GGUF) *(GGUF)* `36♥ · 397.6k↓ · 2026-11-14` — From the author of stable-diffusion.cpp.
+- [Abiray/MiniMax-H3-Pruned-GGUF](https://huggingface.co/Abiray/MiniMax-H3-Pruned-GGUF) *(GGUF)* `91♥ · 818.5k↓ · 2026-08-07` — GGUF built on the pruned weights — the smallest route that still tracks the ComfyUI build.
 
 ### Split-out components
 
 - [Kijai/MiniMax-H3_comfy](https://huggingface.co/Kijai/MiniMax-H3_comfy) `573♥ · 2026-12-02` — Kijai's ComfyUI conversions — the de-facto standard component set, including rank-reduced LoRAs.
 - [Kijai/MiniMax-H3-experimental](https://huggingface.co/Kijai/MiniMax-H3-experimental) `723♥ · 2026-11-24` — Experimental variants from the same author.
-- [Kijai/MiniMax-H3-TAE](https://huggingface.co/Kijai/MiniMax-H3-TAE) `220♥ · 2026-11-15` — Tiny autoencoder — fast previews instead of full VAE decodes.
+- [Kijai/MiniMax-H3-TAE](https://huggingface.co/Kijai/MiniMax-H3-TAE) `221♥ · 2026-11-15` — Tiny autoencoder — fast previews instead of full VAE decodes.
 - [NicoLab28/ClipProj-MiniMax-H3](https://huggingface.co/NicoLab28/ClipProj-MiniMax-H3) `201♥ · 2026-08-16` — Projected text encoder: 15.7GB down to 5.2GB.
-- [Mamad8/MiniMax-H3-Image-VAE](https://huggingface.co/Mamad8/MiniMax-H3-Image-VAE) `99♥ · 8.9k↓ · 2026-08-08` — Image VAE split out for single-frame work.
-- [nicolab28/ComfyUI-ClipProj](https://github.com/nicolab28/ComfyUI-ClipProj) `211★ · 2026-08-17` — The ComfyUI side of ClipProj — swaps the large text encoder for a small one through a learned linear projection.
-- [smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models](https://huggingface.co/smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models) `441♥ · 2026-08-16` — Pre-merged fl2va/ref2va hybrids, for when you would rather download the combination than assemble it with a hybrid loader.
+- [Mamad8/MiniMax-H3-Image-VAE](https://huggingface.co/Mamad8/MiniMax-H3-Image-VAE) `98♥ · 8.2k↓ · 2026-08-08` — Image VAE split out for single-frame work.
+- [nicolab28/ComfyUI-ClipProj](https://github.com/nicolab28/ComfyUI-ClipProj) `215★ · 2026-08-17` — The ComfyUI side of ClipProj — swaps the large text encoder for a small one through a learned linear projection.
+- [smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models](https://huggingface.co/smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models) `440♥ · 2026-08-16` — Pre-merged fl2va/ref2va hybrids, for when you would rather download the combination than assemble it with a hybrid loader.
 
 ## Make it fast
 
@@ -132,27 +132,27 @@ Two separate levers: fewer sampling steps (Turbo LoRAs) and cheaper steps (cachi
 
 ### Turbo LoRAs — 20 steps down to 4–8
 
-- ⭐ [larryvrh/MiniMax-H3-Turbo-Lora](https://huggingface.co/larryvrh/MiniMax-H3-Turbo-Lora) `1.3k♥ · 163.6k↓ · 2026-08-08` — The original 4-step Turbo LoRA, with multiple checkpoint and EMA variants. 4 steps is ~5× faster but smears large motion; 6–8 steps keeps detail and audio quality.
-- [Larryvrh/ComfyUI-MiniMax-H3-Turbo](https://github.com/Larryvrh/ComfyUI-MiniMax-H3-Turbo) `644★ · 2026-08-14` — Matching loader node and Turbo sampler; handles BF16, INT8 ConvRot and pruned builds.
+- ⭐ [larryvrh/MiniMax-H3-Turbo-Lora](https://huggingface.co/larryvrh/MiniMax-H3-Turbo-Lora) `1.3k♥ · 161.1k↓ · 2026-08-08` — The original 4-step Turbo LoRA, with multiple checkpoint and EMA variants. 4 steps is ~5× faster but smears large motion; 6–8 steps keeps detail and audio quality.
+- [Larryvrh/ComfyUI-MiniMax-H3-Turbo](https://github.com/Larryvrh/ComfyUI-MiniMax-H3-Turbo) `642★ · 2026-08-14` — Matching loader node and Turbo sampler; handles BF16, INT8 ConvRot and pruned builds.
 - [lightx2v/Minimax-h3-Turbo](https://huggingface.co/lightx2v/Minimax-h3-Turbo) `1.2k♥ · 2M↓ · 2026-11-24` — Distilled Turbo weights; the method is open-sourced in ModelTC/Minimax-H3-Turbo.
-- [ModelTC/Minimax-H3-Turbo](https://github.com/ModelTC/Minimax-H3-Turbo) `431★ · 2026-08-27` — The 4-step distillation method behind the weights above.
-- [drbaph/MiniMax-H3-Turbo-Lora-ComfyUI](https://huggingface.co/drbaph/MiniMax-H3-Turbo-Lora-ComfyUI) `543♥ · 288.3k↓ · 2026-09-19` — Converted for pruned-build compatibility.
+- [ModelTC/Minimax-H3-Turbo](https://github.com/ModelTC/Minimax-H3-Turbo) `432★ · 2026-08-27` — The 4-step distillation method behind the weights above.
+- [drbaph/MiniMax-H3-Turbo-Lora-ComfyUI](https://huggingface.co/drbaph/MiniMax-H3-Turbo-Lora-ComfyUI) `543♥ · 289k↓ · 2026-09-19` — Converted for pruned-build compatibility.
 - [joyfox/MiniMax-H3-Turbo](https://huggingface.co/joyfox/MiniMax-H3-Turbo) `68♥ · 2026-08-12` — 4-step, BF16 only.
 - [t8star/minimax-h3-4step-turbo-loras-comfyui-exp](https://huggingface.co/t8star/minimax-h3-4step-turbo-loras-comfyui-exp) `66♥ · 2026-08-09` — Built for int8_convrot.
-- [Abiray/MiniMax-H3-Turbo-Lora-Pruned-ComfyUI](https://huggingface.co/Abiray/MiniMax-H3-Turbo-Lora-Pruned-ComfyUI) `51♥ · 6k↓ · 2026-08-09` — Ships with workflow JSON.
+- [Abiray/MiniMax-H3-Turbo-Lora-Pruned-ComfyUI](https://huggingface.co/Abiray/MiniMax-H3-Turbo-Lora-Pruned-ComfyUI) `51♥ · 5.8k↓ · 2026-08-09` — Ships with workflow JSON.
 - [tutututututu/…-AudioVideo-20to8-NFE-LoRA](https://huggingface.co/tutututututu/Tutu-MiniMax-H3-AudioVideo-20to8-NFE-LoRA) `20♥ · 2026-08-09` — 20 → 8 NFE, tuned to keep audio intact.
 
 ### Caching and attention
 
-- [kijai/ComfyUI-SolAttn_triton](https://github.com/kijai/ComfyUI-SolAttn_triton) `511★ · 2026-09-07` — Brings Sol-Attn into ComfyUI via Triton.
+- [kijai/ComfyUI-SolAttn_triton](https://github.com/kijai/ComfyUI-SolAttn_triton) `510★ · 2026-09-07` — Brings Sol-Attn into ComfyUI via Triton.
 - [Saganaki22/ComfyUI-sol-attn](https://github.com/Saganaki22/ComfyUI-sol-attn) `163★ · 2026-08-13` — Another Sol-Attn integration.
-- [xmarre/ComfyUI-Spectrum-MiniMax-H3](https://github.com/xmarre/ComfyUI-Spectrum-MiniMax-H3) `734★ · 2026-11-17` — Spectral prediction to cut steps.
-- [HELPMEEADICE/TE-Speed-MiniMaxH3-OSS](https://github.com/HELPMEEADICE/TE-Speed-MiniMaxH3-OSS) `349★ · 2026-08-03` — Aggressive text-encoder caching.
+- [xmarre/ComfyUI-Spectrum-MiniMax-H3](https://github.com/xmarre/ComfyUI-Spectrum-MiniMax-H3) `732★ · 2026-11-17` — Spectral prediction to cut steps.
+- [HELPMEEADICE/TE-Speed-MiniMaxH3-OSS](https://github.com/HELPMEEADICE/TE-Speed-MiniMaxH3-OSS) `352★ · 2026-08-03` — Aggressive text-encoder caching.
 - [T8mars/comfyui-minimax-h3-blockcache-T8](https://github.com/T8mars/comfyui-minimax-h3-blockcache-T8) `148★ · 2026-09-07` — Block cache.
-- [duckyshell/ComfyUI-MiniMaxH3-FirstBlockCache](https://github.com/duckyshell/ComfyUI-MiniMaxH3-FirstBlockCache) `116★ · 2026-12-13` — First-block cache.
+- [duckyshell/ComfyUI-MiniMaxH3-FirstBlockCache](https://github.com/duckyshell/ComfyUI-MiniMaxH3-FirstBlockCache) `114★ · 2026-12-13` — First-block cache.
 - [lihaoyun6/ComfyUI-MiniMaxH3-Cache](https://github.com/lihaoyun6/ComfyUI-MiniMaxH3-Cache) `77★ · 2026-08-03` — Cache node tuned specifically for H3.
-- [Tr1dae/ComfyUI-MiniMaxH3_LatentUpscaler](https://github.com/Tr1dae/ComfyUI-MiniMaxH3_LatentUpscaler) `287★ · 2026-08-17` — Upscales AV latents.
-- [LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler](https://github.com/LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler) `896★ · 2026-11-10` — Upscales H3's 24-channel latents with a trained network rather than naive interpolation, skipping the expensive VAE decode/encode round trip on the way to high resolution.
+- [Tr1dae/ComfyUI-MiniMaxH3_LatentUpscaler](https://github.com/Tr1dae/ComfyUI-MiniMaxH3_LatentUpscaler) `288★ · 2026-08-17` — Upscales AV latents.
+- [LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler](https://github.com/LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler) `899★ · 2026-11-10` — Upscales H3's 24-channel latents with a trained network rather than naive interpolation, skipping the expensive VAE decode/encode round trip on the way to high resolution.
 
 ## LoRAs and training
 
@@ -160,19 +160,19 @@ Teaching H3 a look it does not have — and the paths to training your own.
 
 ### Style and capability LoRAs
 
-- ⭐ [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) `589♥ · 131.6k↓ · 2026-08-12` — Vendor-trained realistic-people LoRA: 176 clips at a uniform 24fps, 16 hyperparameter runs compared.
+- ⭐ [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) `593♥ · 126.3k↓ · 2026-08-12` — Vendor-trained realistic-people LoRA: 176 clips at a uniform 24fps, 16 hyperparameter runs compared.
 - [Inner-Reflections/MiniMax-H3-Looping-Sketch-Anime](https://huggingface.co/Inner-Reflections/MiniMax-H3-Looping-Sketch-Anime) `88♥ · 2026-08-11` — Looping hand-drawn anime.
-- [Jojocodex/minimax-h3-spatial-physics-lora](https://huggingface.co/Jojocodex/minimax-h3-spatial-physics-lora) `145♥ · 16.8k↓ · 2026-08-19` — Trained for spatial reasoning and object motion rather than a look — aimed at the physics H3 gets wrong.
+- [Jojocodex/minimax-h3-spatial-physics-lora](https://huggingface.co/Jojocodex/minimax-h3-spatial-physics-lora) `145♥ · 15.9k↓ · 2026-08-19` — Trained for spatial reasoning and object motion rather than a look — aimed at the physics H3 gets wrong.
 
 ### Train your own
 
 - ⭐ [fal H3 LoRA Trainer](https://fal.ai/models/minimax/h3/t2v/trainer) — Hosted trainer billed per training step, with t2v, flf2v, i2v and ref2va entry points. Reference material feeds both H3's visual conditioning sequence and the Qwen3-VL prompt side, so picture and sound can be trained together; frames, resolution, rank, steps and reference-conditioning ratio are all adjustable.
 - [fal — how to train an H3 LoRA](https://fal.ai/learn/devs/how-to-train-a-lora-for-minimax-h3) — Their working defaults: 10–200 clips at 24fps, rank 16 and up, lr 2e-4, A/B evaluation on a fixed seed.
 - ⭐ [IAmIronMan42/MiniMax-H3-FineTuning](https://github.com/IAmIronMan42/MiniMax-H3-FineTuning) `112★ · 2026-08-10` — Full fine-tuning on top of the official diffusers integration: separate noise schedules for picture and sound, real stereo audio in training. Run on 8×A800 over 2000+ clips at 30s / 448×768.
-- [modelscope/DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) `13.5k★ · 2026-12-14` — Complete H3 training path — LoRA scripts plus model docs.
+- [modelscope/DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) `13.5k★ · 2026-12-16` — Complete H3 training path — LoRA scripts plus model docs.
 - [DiffSynth — H3 LoRA training script](https://github.com/modelscope/DiffSynth-Studio/blob/main/examples/minimax_h3/model_training/lora/MiniMax-H3-FL2VA.sh) — The FL2VA LoRA training entry point.
-- [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) `12.8k★ · 2026-12-11` — Added H3 t2v and i2v training.
-- [unslothai/unsloth](https://github.com/unslothai/unsloth) `83.9k★ · 2026-12-14` — Lists MiniMax-H3 among its supported training targets.
+- [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) `12.9k★ · 2026-12-15` — Added H3 t2v and i2v training.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) `84.4k★ · 2026-12-17` — Lists MiniMax-H3 among its supported training targets.
 
 ## Unusual tricks
 
@@ -182,7 +182,7 @@ The most interesting corner of this ecosystem: things H3 turned out to do that i
 
 - ⭐ [NikoDemon80/ComfyUI-H3-Motion-Context](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context) `1.5k★ · 2026-12-12` — Recursive generation: reads the previous segment's picture and audio latents directly, takes its last 22 frames as the next segment's opening condition, and re-aligns audio onto one timeline — avoiding the information loss of decoding and re-encoding between segments.
 - [ethanfel/ComfyUI-MiniMaxH3-Context-Loop](https://github.com/ethanfel/ComfyUI-MiniMaxH3-Context-Loop) `595★ · 2026-10-14` — Reviewable long-form workflow: shot planning, per-segment preview, regeneration, checkpoints and automatic stitching.
-- [tritant/ComfyUI_MiniMax_H3_Extender](https://github.com/tritant/ComfyUI_MiniMax_H3_Extender) `415★ · 2026-12-04` — Folds Ref2VA conditioning, Motion Context, disk caching, multi-clip generation and image/audio references into one node, so long continuous sequences stop requiring a hand-built graph.
+- [tritant/ComfyUI_MiniMax_H3_Extender](https://github.com/tritant/ComfyUI_MiniMax_H3_Extender) `419★ · 2026-12-16` — Folds Ref2VA conditioning, Motion Context, disk caching, multi-clip generation and image/audio references into one node, so long continuous sequences stop requiring a hand-built graph.
 
 ### Use a video model to edit one image
 
@@ -192,7 +192,7 @@ The most interesting corner of this ecosystem: things H3 turned out to do that i
 
 ### Other
 
-- [matlowai/ComfyUI-MAINodes](https://github.com/matlowai/ComfyUI-MAINodes) `274★ · 2026-12-04` — Contact-sheet diffusion (several views of one subject in a single generation) plus a motion lab for test-time de-roping.
+- [matlowai/ComfyUI-MAINodes](https://github.com/matlowai/ComfyUI-MAINodes) `274★ · 2026-12-16` — Contact-sheet diffusion (several views of one subject in a single generation) plus a motion lab for test-time de-roping.
 
 ### Audio-only generation, no repository required
 
@@ -204,8 +204,8 @@ H3 makes shots, not films. These projects add what sits above a shot: planning, 
 
 - ⭐ [chiphoton/MiniMax-H3-Codex-Drama](https://github.com/chiphoton/MiniMax-H3-Codex-Drama) `65★ · 2026-11-07` — An installable Codex plugin with nine built-in skills that drives local H3 through the ComfyUI MCP: character and scene design, storyboard keyframes, per-shot workflow selection, then FFmpeg edit, mix, subtitle, export and QC. Prompts, assets, candidate takes and selection results are all kept, so a run can be resumed and each new attempt keeps its own version.
 - ⭐ [huangserva/ComfyUI_MiniMaxH3_Director](https://github.com/huangserva/ComfyUI_MiniMaxH3_Director) `1.7k★ · 2026-08-04` — Segment planning, conditioning, sampling, decoding and export folded into one node; PySceneDetect splits scenes automatically and the previous segment's closing motion and audio become the next one's context.
-- [AIMixer/ComfyUI_MiniMaxH3_Director](https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director) `3.1k★ · 2026-12-11` — Multi-segment directing, adapted to the official nodes.
-- [seesee75-commits/ComfyUI-MiniMaxH3-Director](https://github.com/seesee75-commits/ComfyUI-MiniMaxH3-Director) `374★ · 2026-11-03` — Timeline storyboard.
+- [AIMixer/ComfyUI_MiniMaxH3_Director](https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director) `3.1k★ · 2026-12-14` — Multi-segment directing, adapted to the official nodes.
+- [seesee75-commits/ComfyUI-MiniMaxH3-Director](https://github.com/seesee75-commits/ComfyUI-MiniMaxH3-Director) `376★ · 2026-11-03` — Timeline storyboard.
 - [agent-next/video-agent](https://github.com/agent-next/video-agent) `127★ · 2026-10-10` — "Ollama for MiniMax H3" — a local director layer over ComfyUI.
 - [ChiSuhi/CS-H3-Multimodal-Director](https://github.com/ChiSuhi/CS-H3-Multimodal-Director) `61★ · 2026-08-05` — Multimodal directing setup.
 
@@ -213,34 +213,34 @@ H3 makes shots, not films. These projects add what sits above a shot: planning, 
 
 Installable skills that let a coding agent — Claude Code, Codex, OpenCode and friends — do the prompting and drive the pipeline for you.
 
-- [Rimagination/h3lite](https://github.com/Rimagination/h3lite) `544★ · 2026-11-30` — Hardware-aware Codex skill for local generation through ComfyUI: it profiles what you have and picks the route — low-VRAM fast, or quality — instead of making you choose. Bilingual docs.
+- [Rimagination/h3lite](https://github.com/Rimagination/h3lite) `543★ · 2026-11-30` — Hardware-aware Codex skill for local generation through ComfyUI: it profiles what you have and picks the route — low-VRAM fast, or quality — instead of making you choose. Bilingual docs.
 - [benjiyaya/Minimax-H3-Prompt-AgentSkill](https://github.com/benjiyaya/Minimax-H3-Prompt-AgentSkill) `171★ · 2026-08-06` — Agent Skill that turns media plus a rough idea into a formatted H3 prompt.
-- [SlavaSexton/ComfyUI-Agent-Kit](https://github.com/SlavaSexton/ComfyUI-Agent-Kit) `130★ · 2026-11-02` — One ComfyUI skill that every coding agent can drive — Claude Code, Codex, Gemini CLI, Qwen Code.
-- [T8mars/minimax-h3-prompt-skill-T8](https://github.com/T8mars/minimax-h3-prompt-skill-T8) `384★ · 2026-12-06` — Creative-DNA prompt cases packaged as installable skills.
-- [unknowlei/minimax-h3-opencode-skills](https://github.com/unknowlei/minimax-h3-opencode-skills) `145★ · 2026-08-09` — OpenCode skill suite: directing, routing, multishot planning and prompt generation.
+- [SlavaSexton/ComfyUI-Agent-Kit](https://github.com/SlavaSexton/ComfyUI-Agent-Kit) `131★ · 2026-11-02` — One ComfyUI skill that every coding agent can drive — Claude Code, Codex, Gemini CLI, Qwen Code.
+- [T8mars/minimax-h3-prompt-skill-T8](https://github.com/T8mars/minimax-h3-prompt-skill-T8) `386★ · 2026-12-06` — Creative-DNA prompt cases packaged as installable skills.
+- [unknowlei/minimax-h3-opencode-skills](https://github.com/unknowlei/minimax-h3-opencode-skills) `146★ · 2026-08-09` — OpenCode skill suite: directing, routing, multishot planning and prompt generation.
 
 ## Other ComfyUI nodes
 
 Useful nodes that do not fit the categories above.
 
 - [T8mars/comfyui-minimax-h3-audio-T8](https://github.com/T8mars/comfyui-minimax-h3-audio-T8) `1.3k★ · 2026-12-08` — Audio-side nodes — the part most H3 workflows under-use.
-- [ethanfel/ComfyUI-MiniMax-H3-Guide](https://github.com/ethanfel/ComfyUI-MiniMax-H3-Guide) `369★ · 2026-08-11` — Normalizes prompts into the shape H3 responds to.
-- [Carasibana/ComfyUI-H3-FaceRefine](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) `685★ · 2026-09-13` — Fixes the small-face problem in H3 output: per-frame face tracking, crop, refine, composite back.
-- [HM-RunningHub/ComfyUI_RH_MinMaxH3](https://github.com/HM-RunningHub/ComfyUI_RH_MinMaxH3) `141★ · 2026-08-05` — RunningHub's H3 node pack.
-- [scottmudge/ComfyUI_MinimaxH3HybridLoader](https://github.com/scottmudge/ComfyUI_MinimaxH3HybridLoader) `190★ · 2026-08-11` — Hybridization loader — combine layers and blocks from the fl2va and ref2va models into one.
+- [ethanfel/ComfyUI-MiniMax-H3-Guide](https://github.com/ethanfel/ComfyUI-MiniMax-H3-Guide) `368★ · 2026-08-11` — Normalizes prompts into the shape H3 responds to.
+- [Carasibana/ComfyUI-H3-FaceRefine](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) `690★ · 2026-09-13` — Fixes the small-face problem in H3 output: per-frame face tracking, crop, refine, composite back.
+- [HM-RunningHub/ComfyUI_RH_MinMaxH3](https://github.com/HM-RunningHub/ComfyUI_RH_MinMaxH3) `142★ · 2026-08-05` — RunningHub's H3 node pack.
+- [scottmudge/ComfyUI_MinimaxH3HybridLoader](https://github.com/scottmudge/ComfyUI_MinimaxH3HybridLoader) `191★ · 2026-08-11` — Hybridization loader — combine layers and blocks from the fl2va and ref2va models into one.
 
 ## Prompting
 
 H3 responds to a fairly specific prompt shape. These help you hit it.
 
-- [lightx2v/MiniMax-H3-Prompt-Rewriter-LoRA](https://huggingface.co/lightx2v/MiniMax-H3-Prompt-Rewriter-LoRA) `192♥ · 155↓ · 2026-10-16` — A LoRA that rewrites your prompt instead of your pixels.
+- [lightx2v/MiniMax-H3-Prompt-Rewriter-LoRA](https://huggingface.co/lightx2v/MiniMax-H3-Prompt-Rewriter-LoRA) `194♥ · 154↓ · 2026-10-16` — A LoRA that rewrites your prompt instead of your pixels.
 - [fal — H3 prompting guide](https://fal.ai/learn/devs/minimax-h3-prompting-guide) — Prompting guide with 44 worked video examples.
-- [1038lab/ComfyUI-MiniMax-H3-Promptor](https://github.com/1038lab/ComfyUI-MiniMax-H3-Promptor) `281★ · 2026-09-12` — Cinematic prompt automation.
-- [T8mars/comfyui-minimax-h3-prompt-enhancer-T8](https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8) `445★ · 2026-12-13` — Multimodal prompt enhancement.
-- [Adudeguyman/…-PromptBuilder](https://github.com/Adudeguyman/ComfyUI-Fantastic-MiniMaxH3-PromptBuilder) `358★ · 2026-10-17` — Prompt builder node.
-- [duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer](https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer) `344★ · 2026-12-13` — Local multimodal prompt writer running on Gemma 4 GGUF — no API calls.
+- [1038lab/ComfyUI-MiniMax-H3-Promptor](https://github.com/1038lab/ComfyUI-MiniMax-H3-Promptor) `280★ · 2026-09-12` — Cinematic prompt automation.
+- [T8mars/comfyui-minimax-h3-prompt-enhancer-T8](https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8) `451★ · 2026-12-13` — Multimodal prompt enhancement.
+- [Adudeguyman/…-PromptBuilder](https://github.com/Adudeguyman/ComfyUI-Fantastic-MiniMaxH3-PromptBuilder) `359★ · 2026-10-17` — Prompt builder node.
+- [duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer](https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer) `343★ · 2026-12-15` — Local multimodal prompt writer running on Gemma 4 GGUF — no API calls.
 - [penposs/minimax-h3-video-prompt](https://github.com/penposs/minimax-h3-video-prompt) `69★ · 2026-08-04` — Generates and reviews prompts from a goal plus multimodal references.
-- [benjiyaya/ComfyUI-H3-VisionPromptor](https://github.com/benjiyaya/ComfyUI-H3-VisionPromptor) `132★ · 2026-08-09` — Give it an idea plus optional reference images and it returns a prompt with shots, camera vocabulary, dialogue tags, soundscape and music fields filled in.
+- [benjiyaya/ComfyUI-H3-VisionPromptor](https://github.com/benjiyaya/ComfyUI-H3-VisionPromptor) `133★ · 2026-08-09` — Give it an idea plus optional reference images and it returns a prompt with shots, camera vocabulary, dialogue tags, soundscape and music fields filled in.
 
 ## Ready-made workflows
 
@@ -248,21 +248,21 @@ Drop-in graphs from Civitai and GitHub — including the low-VRAM configurations
 
 ### On GitHub
 
-- [Shrek3OnVH5/MiniMax-H3-NativeAudio-MusicVideo-Workflow](https://github.com/Shrek3OnVH5/MiniMax-H3-NativeAudio-MusicVideo-Workflow) `122★ · 2026-08-05` — Music-video workflow built around H3's native audio.
+- [Shrek3OnVH5/MiniMax-H3-NativeAudio-MusicVideo-Workflow](https://github.com/Shrek3OnVH5/MiniMax-H3-NativeAudio-MusicVideo-Workflow) `123★ · 2026-08-05` — Music-video workflow built around H3's native audio.
 
 ### On Civitai
 
-- [H3 [LightX2V 6-8steps] collection](https://civitai.com/models/579280) *(Workflows)* `40.4k↓` — The most-downloaded H3 workflow collection.
-- [MiniMax H3 INT8/INT4 ConvRot](https://civitai.com/models/2830065) *(Checkpoint)* `59.9k↓` — ConvRot checkpoints packaged for ComfyUI.
-- [Lonecat's Simple Workflows](https://civitai.com/models/2600919) *(Workflows)* `37.2k↓` — Deliberately minimal workflows.
-- [MiniMax H3 lightx2v turbo accelerator](https://civitai.com/models/1063735) *(LORA)* `26.7k↓` — Turbo acceleration packaged as a LoRA drop-in.
-- [MiniMax H3: EZ Turbo / RTX Upscale / LTX Refine](https://civitai.com/models/2831976) *(Workflows)* `18.7k↓` — Turbo plus upscale and refine passes.
-- [T2V / I2V / REF2V Advanced Filmmaking](https://civitai.com/models/2834514) *(Workflows)* `26.9k↓` — Covers all three input modes in one filmmaking setup.
+- [H3 [LightX2V 6-8steps] collection](https://civitai.com/models/579280) *(Workflows)* `40.6k↓` — The most-downloaded H3 workflow collection.
+- [MiniMax H3 INT8/INT4 ConvRot](https://civitai.com/models/2830065) *(Checkpoint)* `60.4k↓` — ConvRot checkpoints packaged for ComfyUI.
+- [Lonecat's Simple Workflows](https://civitai.com/models/2600919) *(Workflows)* `37.8k↓` — Deliberately minimal workflows.
+- [MiniMax H3 lightx2v turbo accelerator](https://civitai.com/models/1063735) *(LORA)* `26.8k↓` — Turbo acceleration packaged as a LoRA drop-in.
+- [MiniMax H3: EZ Turbo / RTX Upscale / LTX Refine](https://civitai.com/models/2831976) *(Workflows)* `18.8k↓` — Turbo plus upscale and refine passes.
+- [T2V / I2V / REF2V Advanced Filmmaking](https://civitai.com/models/2834514) *(Workflows)* `27k↓` — Covers all three input modes in one filmmaking setup.
 - [MiniMax-H3 Multishot Seamless Chain](https://civitai.com/models/2833322) *(Workflows)* `12.3k↓` — Chained multi-shot generation.
-- [Ultra Fastest Workflow (6GB VRAM / 16GB RAM)](https://civitai.com/models/2835250) *(Workflows)* `15.6k↓` — The low-end configuration that actually runs.
-- [SageAttention four-mode workflow](https://civitai.com/models/2831550) *(ComfyWorkflows)* `12.4k↓` — Four SageAttention modes side by side.
+- [Ultra Fastest Workflow (6GB VRAM / 16GB RAM)](https://civitai.com/models/2835250) *(Workflows)* `15.7k↓` — The low-end configuration that actually runs.
+- [SageAttention four-mode workflow](https://civitai.com/models/2831550) *(ComfyWorkflows)* `12.5k↓` — Four SageAttention modes side by side.
 - [4 STEPS TURBO AIO](https://civitai.com/models/2838258) *(Workflows)* `6.2k↓` — All-in-one 4-step setup.
-- [INT4 ConvRot (12GB VRAM)](https://civitai.com/models/2830162) *(Checkpoint)* `5.6k↓` — Fits H3 into 12GB.
+- [INT4 ConvRot (12GB VRAM)](https://civitai.com/models/2830162) *(Checkpoint)* `5.7k↓` — Fits H3 into 12GB.
 - [SEEDVR2 upscaler + Ollama prompt helper](https://civitai.com/models/2836319) *(Workflows)* `5.5k↓` — Upscaling and a local prompt assistant in one graph.
 - [Claymation Transformation](https://civitai.com/models/1659949) *(LORA)* `2.8k↓` — Clay-animation look.
 
@@ -288,8 +288,8 @@ Guides and news sources that keep up.
 
 Other people covering the same ground, usefully.
 
-- [wildminder/awesome-minimax-H3](https://github.com/wildminder/awesome-minimax-H3) `640★ · 2026-11-25` — Deeply detailed on weights, quantizations and node inventory — the reference to reach for when you want file-level specifics.
-- [AtlasCloudAI/awesome-minimax-h3-prompts](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts) `80★ · 2026-12-13` — Our companion list: H3 prompts from the official showcase, each with its generated preview, in 20 languages.
+- [wildminder/awesome-minimax-H3](https://github.com/wildminder/awesome-minimax-H3) `644★ · 2026-12-14` — Deeply detailed on weights, quantizations and node inventory — the reference to reach for when you want file-level specifics.
+- [AtlasCloudAI/awesome-minimax-h3-prompts](https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts) `80★ · 2026-12-16` — Our companion list: H3 prompts from the official showcase, each with its generated preview, in 20 languages.
 
 ---
 
@@ -301,7 +301,7 @@ H3 is MiniMax's open-weight omni-modal video model. Instead of treating text-to-
 
 - **SFW only.** A meaningful slice of the H3 LoRA scene is adult-oriented. None of it is here, and neither are uncensored components such as stripped text encoders — including otherwise-good speed work that depends on them.
 - **Popularity floor, with one exemption.** 50+ stars on GitHub, 10+ likes on Hugging Face, 500+ downloads on Civitai. The floor keeps out the SEO shells that crowd this keyword. The single exemption is official recognition: anything MiniMax named itself goes in regardless — two of the best entries here have single-digit stars.
-- **Every link resolves.** The whole list was re-checked against the GitHub, Hugging Face and Civitai APIs on 2026-12-14. Entries that had gone private, 404'd, or that could not be verified programmatically were dropped rather than carried over on trust.
+- **Every link resolves.** The whole list was re-checked against the GitHub, Hugging Face and Civitai APIs on 2026-12-17. Entries that had gone private, 404'd, or that could not be verified programmatically were dropped rather than carried over on trust.
 - **H3, not MiniMax.** See the scope note above.
 
 ## How this list stays current
