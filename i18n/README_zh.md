@@ -1,6 +1,6 @@
 # Awesome MiniMax H3
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Entries](https://img.shields.io/badge/entries-137-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3) [![Verified](https://img.shields.io/badge/links%20verified-2026--12--24-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Entries](https://img.shields.io/badge/entries-138-blue.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3) [![Verified](https://img.shields.io/badge/links%20verified-2026--12--24-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-minimax-h3)
 
 > 围绕 MiniMax H3 长出来的一切——这是一个开放权重的全模态视频模型，画面与原生音频一起生成。权重、量化、LoRA、ComfyUI 节点、现成工作流，以及社区挖出来的各种玩法。每条都实测过、带日期。
 
@@ -95,6 +95,7 @@
 - [akhaliq/MiniMax-H3-Turbo-Lora](https://huggingface.co/spaces/akhaliq/MiniMax-H3-Turbo-Lora) `126♥ · 2026-08-24` — 另一个托管的 Turbo LoRA demo。
 - [geocine/MiniMax-H3-Prompt-Enhancer](https://huggingface.co/spaces/geocine/MiniMax-H3-Prompt-Enhancer) `23♥ · 2026-08-09` — 把粗略想法扩写成适配 H3 的提示词。
 - [Atlas Cloud — 托管 H3 API](https://www.atlascloud.ai/models/minimax/h3/text-to-video?utm_source=github&utm_campaign=awesome-minimax-h3) — 托管的 t2v / i2v / ref2v 接口，适合不想让 42GB 常驻本地的情况。利益相关：由维护本清单的团队运营。
+- [MartLLM](https://martllm.com/models/minimax/minimax-h3-chili-reference-to-video) — 转售 H3 渲染的市场，每秒 $0.0153 起，每次调用先给出硬性最高价。读取与报价有免密钥的公共 MCP 端点。
 
 ## 塞进你的显卡
 
