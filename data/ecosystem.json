@@ -554,6 +554,19 @@
                 "en": "Hosted t2v, i2v and ref2v endpoints, for when you would rather not keep 42GB resident. Disclosure: run by the people who maintain this list.",
                 "zh": "托管的 t2v / i2v / ref2v 接口，适合不想让 42GB 常驻本地的情况。利益相关：由维护本清单的团队运营。"
               }
+            },
+            {
+              "kind": "link",
+              "name": {
+                "en": "MartLLM",
+                "zh": "MartLLM"
+              },
+              "url": "https://martllm.com/models/minimax/minimax-h3-chili-reference-to-video",
+              "metrics": {},
+              "note": {
+                "en": "Marketplace reselling H3 renders from $0.0153 per second, each call quoted at a hard maximum before it runs. Keyless public MCP endpoint for reads and quotes.",
+                "zh": "转售 H3 渲染的市场，每秒 $0.0153 起，每次调用先给出硬性最高价。读取与报价有免密钥的公共 MCP 端点。"
+              }
             }
           ]
         }
